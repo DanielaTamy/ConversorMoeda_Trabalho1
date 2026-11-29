@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Converter recursos"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/seletor_origem"
+            android:text="Moeda de origem" />
+
+        <Spinner
+            android:id="@+id/seletor_origem"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:labelFor="@id/seletor_destino"
+            android:text="Moeda de destino" />
+
+        <Spinner
+            android:id="@+id/seletor_destino"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <EditText
+            android:id="@+id/campo_conversao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Valor na moeda de origem"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/campo_chave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Chave da AwesomeAPI"
+            android:inputType="textPassword"
+            android:saveEnabled="false" />
+
+        <Button
+            android:id="@+id/botao_converter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="converter"
+            android:text="Converter" />
+
+        <ProgressBar
+            android:id="@+id/progresso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="Consultando cotação"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/texto_resultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>
