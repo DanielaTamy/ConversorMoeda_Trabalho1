@@ -1,3 +1,34 @@
 <resources>
-    <string name="app_name">ConversorMoeda</string>
+    <string name="app_name">Conversor de Moeda</string>
+    <string name="titulo_carteira">Carteira virtual</string>
+    <string name="titulo_deposito">Depositar em reais</string>
+    <string name="titulo_recursos">Recursos da carteira</string>
+    <string name="titulo_conversao">Converter recursos</string>
+    <string name="abrir_deposito">Depositar R$</string>
+    <string name="abrir_recursos">Listar recursos</string>
+    <string name="abrir_conversao">Converter recursos</string>
+    <string name="saldo_reais">Saldo em reais: %1$s</string>
+    <string name="hint_valor_deposito">Valor em reais</string>
+    <string name="depositar">Depositar</string>
+    <string name="deposito_realizado">Depósito realizado</string>
+    <string name="erro_valor_deposito">Informe um valor positivo com até 2 casas decimais</string>
+    <string name="erro_limite">Valor fora do limite</string>
+    <string name="erro_salvar_deposito">Falha ao salvar o depósito</string>
+    <string name="erro_carteira">Falha ao acessar os saldos da carteira</string>
+    <string name="moeda_origem">Moeda de origem</string>
+    <string name="moeda_destino">Moeda de destino</string>
+    <string name="hint_valor_conversao">Valor na moeda de origem</string>
+    <string name="converter">Converter</string>
+    <string name="consultando_cotacao">Consultando cotação</string>
+    <string name="erro_moedas_iguais">Escolha moedas diferentes</string>
+    <string name="erro_valor_conversao">Informe um valor positivo com até %1$d casas decimais</string>
+    <string name="saldo_insuficiente">Saldo insuficiente em %1$s</string>
+    <string name="erro_cotacao">Cotação incompleta ou inválida</string>
+    <string name="erro_rede">Falha de rede. Confira a conexão e tente novamente.</string>
+    <string name="erro_acesso_api">Acesso negado pela AwesomeAPI. Confira a chave configurada.</string>
+    <string name="erro_limite_api">Limite de consultas atingido. Tente novamente mais tarde.</string>
+    <string name="erro_http">Não foi possível obter a cotação (HTTP %1$d)</string>
+    <string name="erro_resposta_api">Resposta de cotação inválida</string>
+    <string name="erro_limite_conversao">Valor fora dos limites de conversão</string>
+    <string name="convertido">Convertido: %1$s</string>
 </resources>

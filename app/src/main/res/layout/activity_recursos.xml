@@ -8,7 +8,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
-        android:text="Recursos da carteira"
+        android:text="@string/titulo_recursos"
         android:textSize="25sp"
         android:textStyle="bold" />
     <ListView

@@ -7,7 +7,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Depositar em reais"
+        android:text="@string/titulo_deposito"
         android:textSize="25sp"
         android:textStyle="bold" />
     <TextView
@@ -21,11 +21,11 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:hint="Valor em reais"
+        android:hint="@string/hint_valor_deposito"
         android:inputType="numberDecimal" />
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="depositar"
-        android:text="Depositar" />
+        android:text="@string/depositar" />
 </LinearLayout>

@@ -1,6 +1,16 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
 }
+
+val awesomeApiKey = Properties().run {
+    val arquivo = rootProject.file("local.properties")
+    if (arquivo.isFile) arquivo.inputStream().use { load(it) }
+    getProperty("awesomeApiKey", "").trim()
+}
+require(awesomeApiKey.all { it in '!'..'~' }) { "awesomeApiKey contém caracteres inválidos" }
+val awesomeApiKeyEscaped = awesomeApiKey.replace("\\", "\\\\").replace("\"", "\\\"")
 
 android {
     namespace = "com.example.conversormoeda"
@@ -13,11 +23,16 @@ android {
     defaultConfig {
         applicationId = "com.example.conversormoeda"
         minSdk = 29
-        targetSdk = 29
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField("String", "AWESOME_API_KEY", "\"$awesomeApiKeyEscaped\"")
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     buildTypes {
